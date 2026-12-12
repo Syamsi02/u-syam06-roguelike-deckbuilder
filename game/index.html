@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="backdrop"></div>
+  <header id="topbar">
+    <div id="brand">EMBERFALL</div>
+    <div id="runstats"></div>
+    <div id="topbtns">
+      <button id="btn-deck" class="topbtn" title="View your deck">Deck <span id="deckcount">0</span></button>
+      <button id="btn-map" class="topbtn" title="View the map">Map</button>
+      <button id="btn-sound" class="topbtn" title="Toggle sound">Sound on</button>
+      <button id="btn-help" class="topbtn" title="How to play">?</button>
+    </div>
+  </header>
+  <main id="screen"></main>
+  <div id="overlay" class="hidden"></div>
+  <div id="floaters"></div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
